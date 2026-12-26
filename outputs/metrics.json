@@ -1,0 +1,35 @@
+{
+  "dataset_shape": [
+    2800,
+    15
+  ],
+  "best_params": {
+    "subsample": 0.9,
+    "reg_lambda": 2.0,
+    "n_estimators": 500,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.75
+  },
+  "best_iteration_early_stopping": 657,
+  "cv_5fold_mean_r2": 0.98391,
+  "ridge_baseline_metrics": {
+    "rmse": 74269.69,
+    "mae": 56211.98,
+    "mape_pct": 8.98,
+    "r2": 0.95302
+  },
+  "xgboost_test_metrics": {
+    "rmse": 40538.67,
+    "mae": 29948.4,
+    "mape_pct": 4.14,
+    "r2": 0.986
+  },
+  "top_5_features": [
+    "overall_qual",
+    "gr_liv_area_sqft",
+    "neighborhood_OldTown",
+    "neighborhood_Suburbia",
+    "neighborhood_Waterfront"
+  ]
+}
